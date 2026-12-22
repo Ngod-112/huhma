@@ -1,37 +1,44 @@
+/* Сброс стандартных отступов и настройка расчёта размеров */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* Плавная прокрутка по странице */
 html {
     scroll-behavior: smooth;
 }
 
+/* Основные настройки текста и фона сайта */
 body {
     font-family: Arial, sans-serif;
     color: #333;
     background-color: #fff;
 }
 
+/* Общий контейнер: ограничивает ширину содержимого и выравнивает его по центру */
 .container {
     max-width: 1150px;
     margin: 0 auto;
     padding: 0 20px;
 }
 
+/* Общие отступы для секций сайта */
 .section {
     padding: 85px 0;
 }
 
 
 
+/* Верхняя часть сайта */
 header {
     background-color: white;
     padding: 22px 0;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
 }
 
+/* Расположение логотипа, меню и кнопки в шапке */
 .header-content {
     display: flex;
     align-items: center;
@@ -48,6 +55,7 @@ header {
     color: #e66c58;
 }
 
+/* Навигационное меню */
 nav {
     display: flex;
     gap: 25px;
@@ -73,6 +81,7 @@ nav a:hover {
 
 
 
+/* Главный экран сайта с фоновым градиентом */
 .hero {
     background: linear-gradient(110deg, #fff1eb, #ffe0d5);
     min-height: 490px;
@@ -80,6 +89,7 @@ nav a:hover {
     align-items: center;
 }
 
+/* Контейнер содержимого главного экрана */
 .hero-content {
     width: 100%;
 }
@@ -128,6 +138,7 @@ nav a:hover {
 
 
 
+/* Общий стиль заголовков второго уровня */
 h2 {
     font-size: 35px;
     margin-bottom: 25px;
@@ -144,6 +155,7 @@ h2 {
 
 
 
+/* Секция с информацией о проекте */
 .about {
     text-align: center;
 }
@@ -153,6 +165,7 @@ h2 {
     margin-right: auto;
 }
 
+/* Карточки с основными направлениями работы */
 .about-cards {
     display: flex;
     gap: 25px;
@@ -160,6 +173,7 @@ h2 {
 }
 
 
+/* Общий стиль информационных карточек */
 .card {
     flex: 1;
     padding: 35px 25px;
@@ -213,17 +227,20 @@ h2 {
 
 
 
+/* Секция с проектами помощи */
 .projects {
     background-color: #fafafa;
     text-align: center;
 }
 
+/* Расположение карточек проектов */
 .project-cards {
     display: flex;
     gap: 25px;
     margin: 40px 0;
 }
 
+/* Внешний вид отдельной карточки проекта */
 .project-card {
     flex: 1;
     background-color: white;
@@ -282,6 +299,7 @@ h2 {
 
 
 
+/* Секция с призывом помочь */
 .help {
     background-color: #fff1eb;
 }
@@ -299,6 +317,7 @@ h2 {
 
 
 
+/* Секция контактной информации */
 .contacts {
     text-align: center;
 }
@@ -319,6 +338,7 @@ h2 {
 
 
 
+/* Адаптация основных элементов для экранов до 850 пикселей */
 @media (max-width: 850px) {
 
     .header-content {
@@ -341,7 +361,8 @@ h2 {
         font-size: 42px;
     }
 
-    .footer-content {
+    /* Колонки с информацией в футере */
+.footer-content {
         flex-direction: column;
         gap: 15px;
         text-align: center;
@@ -367,6 +388,7 @@ h2 {
 
 
 
+/* Кнопка перехода к отдельному проекту */
 .project-button {
     display: inline-block;
     margin-top: 20px;
@@ -398,12 +420,14 @@ h2 {
 
 
 
+/* Основной блок страницы пожертвований */
 .donation-section {
     background-color: #fff8f5;
     min-height: 650px;
     padding: 80px 20px;
 }
 
+/* Контейнер формы пожертвования */
 .donation-container {
     max-width: 750px;
     margin: 0 auto;
@@ -422,6 +446,7 @@ h2 {
     margin-bottom: 35px;
 }
 
+/* Карточка с вариантами суммы пожертвования */
 .donation-box {
     background-color: white;
     padding: 35px;
@@ -436,6 +461,7 @@ h2 {
 
 
 
+/* Сетка с вариантами суммы пожертвования */
 .amount-options {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -456,6 +482,7 @@ h2 {
     transition: 0.3s;
 }
 
+/* Оформление выбранного варианта суммы */
 .amount input:checked + span {
     background-color: #e66c58;
     color: white;
@@ -486,6 +513,7 @@ h2 {
 
 
 
+/* Кнопка отправки формы пожертвования */
 .donation-button {
     width: 100%;
     padding: 16px;
@@ -521,6 +549,7 @@ h2 {
 
 
 
+/* Секция с примерами уже оказанной помощи */
 .helped-section {
     background-color: #fff8f5;
     padding: 80px 0;
@@ -538,6 +567,7 @@ h2 {
     margin: 0 auto;
 }
 
+/* Сетка карточек с историями помощи */
 .helped-cards {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -590,6 +620,7 @@ h2 {
 
 
 
+/* Изменение формы пожертвования и карточек на небольших экранах */
 @media (max-width: 600px) {
 
     .donation-container h1 {
@@ -616,6 +647,7 @@ h2 {
 
 
 
+/* Дополнительная адаптация контейнеров и сеток для планшетов */
 @media (max-width: 850px) {
 
     .container {
@@ -652,6 +684,7 @@ h2 {
 }
 
 
+/* Настройки расположения и размеров элементов на телефонах */
 @media (max-width: 600px) {
 
     body {
@@ -814,6 +847,7 @@ h2 {
     }
 }
 
+/* Дополнительная настройка для очень узких экранов */
 @media (max-width: 380px) {
 
     .hero h1 {
@@ -837,8 +871,9 @@ h2 {
     }
 }
 
-/* Исправленная адаптация галереи */
+/* адаптация галереи */
 
+/* Расположение текста и фотогалереи на главном экране */
 .hero-layout {
     display: flex;
     align-items: center;
@@ -846,6 +881,7 @@ h2 {
     gap: 45px;
 }
 
+/* Блок фотогалереи */
 .hero-gallery {
     flex: 1 1 50%;
     width: 50%;
@@ -864,6 +900,7 @@ h2 {
     display: none;
 }
 
+/* Область показа выбранного изображения галереи */
 .gallery-images {
     position: relative;
     width: 100%;
@@ -871,6 +908,7 @@ h2 {
     border-radius: 14px;
 }
 
+/* Слайды галереи: по умолчанию скрыты */
 .gallery-slide {
     display: none;
     width: 100%;
@@ -887,6 +925,7 @@ h2 {
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
 }
 
+/* Показывает слайд, соответствующий выбранному переключателю */
 #photo1:checked ~ .gallery-images .slide1,
 #photo2:checked ~ .gallery-images .slide2,
 #photo3:checked ~ .gallery-images .slide3,
@@ -894,6 +933,7 @@ h2 {
     display: block;
 }
 
+/* Элементы управления галереей */
 .gallery-controls {
     display: flex;
     justify-content: center;
@@ -906,6 +946,7 @@ h2 {
     gap: 12px;
 }
 
+/* Круглые переключатели слайдов */
 .gallery-dots label {
     display: block;
     width: 11px;
@@ -924,6 +965,7 @@ h2 {
     transform: scale(1.3);
 }
 
+/* На планшетах галерея и текст располагаются друг под другом */
 @media (max-width: 850px) {
     .hero {
         min-height: auto;
@@ -1001,9 +1043,7 @@ h2 {
     }
 }
 
-
-
-/* Футер */
+/* Общий внешний вид футера */
 footer {
     background-color: #292929;
     color: #F2EBE4;
@@ -1067,7 +1107,7 @@ footer {
     font-size: 13px;
 }
 
-/* Адаптация футера */
+/* Изменение расположения футера на небольших экранах */
 @media (max-width: 700px) {
     .footer-content {
         flex-direction: column;
@@ -1093,8 +1133,9 @@ footer {
     }
 }
 
-/* ===== Дополнительные страницы ===== */
+/* Стили для информационных страниц: правила, FAQ и другие разделы */
 
+/* Общая область информационной страницы */
 .info-page {
     min-height: 75vh;
     padding: 65px 20px 80px;
@@ -1132,6 +1173,7 @@ footer {
     margin: 0 auto;
 }
 
+/* Карточка с текстовой информацией */
 .info-card {
     background: white;
     padding: 30px;
@@ -1208,7 +1250,7 @@ footer {
     }
 }
 
-/* Политика конфиденциальности */
+/* Стили страницы политики конфиденциальности */
 
 .privacy-page {
     max-width: 900px;
@@ -1218,6 +1260,7 @@ footer {
     line-height: 1.2;
 }
 
+/* Выделенный информационный блок с предупреждением */
 .privacy-warning {
     background: #fff0e9;
     border-left: 4px solid #e66c58;
@@ -1279,13 +1322,14 @@ footer {
 }
 
 
-/* Статистика и видео */
+/* Секция со статистикой и видеоматериалом */
 
 .impact-section {
     padding: 80px 0;
     background: #f7f1eb;
 }
 
+/* Размещение текстовой информации и видео в две колонки */
 .impact-content {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -1305,6 +1349,7 @@ footer {
     margin-bottom: 30px;
 }
 
+/* Сетка с показателями статистики */
 .impact-stats {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -1367,7 +1412,8 @@ footer {
         line-height: 1.5;
     }
 
-    .impact-video {
+    /* Контейнер для адаптивного видео */
+.impact-video {
         width: 100%;
         min-width: 0;
     }
@@ -1423,10 +1469,7 @@ footer {
     text-decoration: none;
 }
 
-
-
- /* СТРАНИЦА ОПЛАТЫ */
-
+/* Общая область страницы оплаты */
 .payment-page {
     padding: 75px 15px;
     min-height: 65vh;
@@ -1439,6 +1482,7 @@ footer {
     margin: 0 auto;
 }
 
+/* Карточка с информацией о способе оплаты */
 .payment-card {
     width: 100%;
     max-width: 600px;
@@ -1468,6 +1512,7 @@ footer {
     line-height: 1.7;
 }
 
+/* Блок с описанием способа оплаты и QR-кодом */
 .payment-method {
     margin: 30px 0;
     padding: 25px;
@@ -1487,6 +1532,7 @@ footer {
     line-height: 1.6;
 }
 
+/* Контейнер QR-кода: сохраняет квадратную форму */
 .qr-wrapper {
     width: min(240px, 100%);
     aspect-ratio: 1 / 1;
@@ -1533,7 +1579,7 @@ footer {
     color: #e66c58;
 }
 
-/* Адаптация страницы оплаты */
+/* Адаптация страницы оплаты для небольших экранов */
 
 @media (max-width: 600px) {
 
@@ -1601,6 +1647,7 @@ footer {
 }
 
 
+/* Если кнопка пожертвования является ссылкой, убираем подчёркивание */
 a.donation-button {
     display: block;
     text-align: center;
